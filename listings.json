@@ -1,11 +1,5 @@
 [
   {
-    "listing": "/Libros/index.html",
-    "items": [
-      "/Libros/terminal.html"
-    ]
-  },
-  {
     "listing": "/blog/index.html",
     "items": [
       "/blog/viaje-foton-archivo-digital.html",
